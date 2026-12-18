@@ -9,6 +9,21 @@ toc: false
 
 ::::: {.project}
 ::: {}
+[![](images/projects/inside-the-sandbox.png){fig-alt="Card showing a sample task and how often the agents found the hidden problem with each of three request endings"}](https://hersh-gupta.github.io/inside-the-sandbox/)
+:::
+::: {}
+[2026 · Agent evaluation]{.project-meta}
+
+## Inside the sandbox
+
+An interactive look at how two small open models, working as personal-assistant agents, handle everyday tasks with a hidden problem. Try each task yourself, then read what each agent did and its private reasoning.
+
+[[Live site →](https://hersh-gupta.github.io/inside-the-sandbox/) [Code →](https://github.com/hersh-gupta/inside-the-sandbox) [Data →](https://huggingface.co/datasets/hvgupta1/inside-the-sandbox)]{.project-links}
+:::
+:::::
+
+::::: {.project}
+::: {}
 [![](images/projects/agent-safety-judges.png){fig-alt="Chart comparing tuned and untuned safety judge scores"}](https://github.com/hersh-gupta/agent-safety-judges)
 :::
 ::: {}
