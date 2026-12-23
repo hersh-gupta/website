@@ -9,6 +9,21 @@ toc: false
 
 ::::: {.project}
 ::: {}
+[![](images/projects/boston-bike-lanes.png){fig-alt="3D map of central Boston with protected bike lanes as tall green walls, flexpost lanes in lime and painted lanes in blue"}](https://bostonbikenetwork.netlify.app/)
+:::
+::: {}
+[2026 · Interactive map, open data]{.project-meta}
+
+## Boston Bike Lanes
+
+An interactive 3D map of Boston's bike lanes from 2007 to 2026, showing which are protected, flexpost-only or painted. The taller the lane, the more it separates bikes from traffic.
+
+[[Live map →](https://bostonbikenetwork.netlify.app/) [Code →](https://github.com/hersh-gupta/boston-bike-lanes)]{.project-links}
+:::
+:::::
+
+::::: {.project}
+::: {}
 [![](images/projects/inside-the-sandbox.png){fig-alt="Card showing a sample task and how often the agents found the hidden problem with each of three request endings"}](https://hersh-gupta.github.io/inside-the-sandbox/)
 :::
 ::: {}
