@@ -1,9 +1,13 @@
 ---
-title: "How government analytics teams can embrace #PublicMoneyPublicCode"
-author: "Hersh Gupta"
-date: "2023-04-02"
-categories: [Open Source, Government]
-image: "cover.webp"
+title: 'How government analytics teams can embrace #PublicMoneyPublicCode'
+author: Hersh Gupta
+date: '2023-04-02'
+categories:
+  - Open Source
+  - Government
+image: cover.webp
+slug: government-analytics-oss
+atUri: at://did:plc:7obcdkmaphcucglm3a777gct/site.standard.document/3n5edf2atzb2o
 ---
 
 The push for [Public Money, Public Code](https://publiccode.eu/en/) started in Europe with the aim that government software developed for the public sector should be made publicly available via a Free and Open Source Software (FOSS) license. In fact, there are [economic, moral, transparency, and participatory related reasons](https://ben.balter.com/2015/11/23/why-open-source/) why governments should use and publish open source software. Recently, [bipartisan legislation](https://www.hsgac.senate.gov/media/majority-media/peters-and-portman-introduce-bipartisan-legislation-to-help-secure-open-source-software_/) has been introduced in the US Senate that would, among other things, "codify open source software as public infrastructure."

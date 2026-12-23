@@ -1,13 +1,18 @@
 ---
-title: "Building Smarter 311 Systems with Vision Models"
-author: "Hersh Gupta"
+title: Building Smarter 311 Systems with Vision Models
+author: Hersh Gupta
 editor: visual
-date: "2024-12-14"
-categories: [Government, AI, LMM]
-description: "Enhance city service requests with AI"
-image: "smart-311-cover.png"
+date: '2024-12-14'
+categories:
+  - Government
+  - AI
+  - LMM
+description: Enhance city service requests with AI
+image: smart-311-cover.png
 execute:
   enabled: false
+slug: smarter-311-with-vision-models
+atUri: at://did:plc:7obcdkmaphcucglm3a777gct/site.standard.document/3n5edezpmgy2l
 ---
 
 ```{=html}

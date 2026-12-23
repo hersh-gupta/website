@@ -1,13 +1,18 @@
 ---
-title: "What I Learned Building CityUpdate: An AI-Powered Data Product for Public Sector Transparency"
-author: "Hersh Gupta"
+title: 'What I Learned Building CityUpdate: An AI-Powered Data Product for Public Sector Transparency'
+author: Hersh Gupta
 editor: visual
-date: "2025-02-12"
-categories: [Government, AI, LLM]
-description: "What I learned building CityUpdate, an AI powered data product for the public sector"
-image: "cover.png"
+date: '2025-02-12'
+categories:
+  - Government
+  - AI
+  - LLM
+description: What I learned building CityUpdate, an AI powered data product for the public sector
+image: cover.png
 execute:
   eval: false
+slug: building-ai-power-app-for-government
+atUri: at://did:plc:7obcdkmaphcucglm3a777gct/site.standard.document/3n5edezm7l727
 ---
 
 [![CityUpdate](cover.png)](https://hersh-gupta.github.io/cityupdate/){width=600 fig-align="center"}

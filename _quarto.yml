@@ -4,6 +4,8 @@ project:
     - "*.qmd"
     - "posts/**/*.qmd"
     - "talks/**/*.qmd"
+  resources:
+    - ".well-known/site.standard.publication"
 execute:
   freeze: auto
 website:
@@ -47,6 +49,8 @@ website:
   page-footer:
     center: |
       Made with [Quarto](https://quarto.org/) · [Source on GitHub](https://github.com/hersh-gupta/website)
+filters:
+  - _filters/standard-site.lua
 format:
   html:
     theme:

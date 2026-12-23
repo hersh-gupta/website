@@ -1,9 +1,13 @@
 ---
-title: "How Cities Can Create Better Data Interfaces: Lessons Learned from Redesigning RentSmart Boston"
-author: "Hersh Gupta"
-date: "2023-11-15"
-categories: [Open Source, Government]
-image: "cover.webp"
+title: 'How Cities Can Create Better Data Interfaces: Lessons Learned from Redesigning RentSmart Boston'
+author: Hersh Gupta
+date: '2023-11-15'
+categories:
+  - Open Source
+  - Government
+image: cover.webp
+slug: redesigning-rent-smart-boston
+atUri: at://did:plc:7obcdkmaphcucglm3a777gct/site.standard.document/3n5edf25krn2k
 ---
 
 ![](cover.webp)

@@ -1,9 +1,13 @@
 ---
-title: "City Government Open Source Efforts, Ranked by Their Github Stats"
-author: "Hersh Gupta"
-date: "2021-12-22"
-categories: [Open Source, Government]
-image: "cover.webp"
+title: City Government Open Source Efforts, Ranked by Their Github Stats
+author: Hersh Gupta
+date: '2021-12-22'
+categories:
+  - Open Source
+  - Government
+image: cover.webp
+slug: city-government-open-source
+atUri: at://did:plc:7obcdkmaphcucglm3a777gct/site.standard.document/3n5edf2ekfv2k
 ---
 
 In 2016, then US Chief Information Officer Tony Scott [announced](https://obamawhitehouse.archives.gov/blog/2016/11/03/peoples-code-now-codegov) the launch of [code.gov](https://code.gov/), stating    

@@ -1,0 +1,14 @@
+{
+  "$schema": "https://tangled.org/stevedylan.dev/sequoia/raw/main/sequoia.schema.json",
+  "siteUrl": "https://hershgupta.com",
+  "contentDir": "posts",
+  "removeIndexFromSlug": true,
+  "publicDir": ".",
+  "outputDir": "./dist",
+  "publicationUri": "at://did:plc:7obcdkmaphcucglm3a777gct/site.standard.publication/3n5ed6ko74w25",
+  "frontmatter": {
+    "tags": "categories",
+    "slugField": "slug"
+  },
+  "publishContent": true
+}

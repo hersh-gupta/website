@@ -1,10 +1,15 @@
 ---
-title: "Local Vision-Language Model Experimentation for Public Sector Use Cases"
-author: "Hersh Gupta"
+title: Local Vision-Language Model Experimentation for Public Sector Use Cases
+author: Hersh Gupta
 editor: visual
-date: "2024-11-27"
-categories: [Open Source, Government, AI]
-image: "cover.webp"
+date: '2024-11-27'
+categories:
+  - Open Source
+  - Government
+  - AI
+image: cover.webp
+slug: local-lmms-in-government
+atUri: at://did:plc:7obcdkmaphcucglm3a777gct/site.standard.document/3n5edezszsy2l
 ---
 
 Computer vision has evolved many times, from basic [handwriting pattern recognition](https://en.wikipedia.org/wiki/MNIST_database) to [object detection](https://en.wikipedia.org/wiki/Object_detection). Now, with the emergence of [Large Multimodal Model (LMM)](https://en.wikipedia.org/wiki/Multimodal_learning), it’s experiencing another dramatic transformation. LMMs can now process images and generate descriptions, insights, analysis and even new prompts for other models. Large (and even mid-sized) tech companies have the resources to deploy these models in the cloud and support them with teams dedicated to their upkeep. Government, however, has long lacked this luxury – [there are very few ML/AI teams in government](https://www.nextgov.com/artificial-intelligence/2023/11/people-problem-behind-governments-ai-ambitions/392212/), and where they exist are in already well-funded agencies and organizations. Therefore, there’s a compelling case for experimenting with these models while taking the lowest-cost, lowest-risk approach.
