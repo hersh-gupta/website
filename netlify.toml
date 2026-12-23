@@ -1,6 +1,6 @@
 [build.environment]
-  # Match the local toolchain (Node 24 / npm 11)
-  NODE_VERSION = "24"
+  # Current Node LTS; only the Quarto build plugin uses it
+  NODE_VERSION = "26"
 
 [[plugins]]
 package = "@quarto/netlify-plugin-quarto"
